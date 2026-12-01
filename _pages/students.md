@@ -24,7 +24,7 @@ I'm looking for students who are excited about designing and building human-cent
 
 I may have Ph.D. positions in Computer Science starting Fall 2027. Strong candidates should be self-motivated, passionate about research, interested in human-centered computing, and have programming skills. Ph.D. students at UVM typically are funded with full tuition and a minimum stipend of $36,000/year. Learn about the Ph.D. program <a href="https://www.uvm.edu/cems/cs/program/phd-computer-science" target="_blank">here</a>.
  
-**Please do not email me about prospective Ph.D. positions.**, An interest form will be available here in late December, 2026. It will ask about your background, research interests, how they connect to my work, and a link to your CV or résumé. I will contact students whose interests may be a good fit.
+**Please do not email me about prospective Ph.D. positions.** An interest form will be available here in late December, 2026. It will ask about your background, research interests, how they connect to my work, and a link to your CV or résumé. I will contact students whose interests may be a good fit.
 
 ### Current Undergraduate/Master's Students at UVM
 
