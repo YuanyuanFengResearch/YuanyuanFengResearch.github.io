@@ -18,19 +18,33 @@ redirect_from:
 
 ## Prospective students
 
-I'm looking for students who are excited about designing and building human-centered computing systems to improve people’s personal wellbeing and to achieve greater social good. I want to work with students who are passionate about one of these research areas: **human-computer interaction, usable privacy & security, privacy-enhancing technologies, health informatics, responsible artificial intelligence (AI)**. You may find more about my research under the [Research](/research) page or by reading some of my recent publications via <a href="https://scholar.google.com/citations?hl=en&user=XjkbPSwAAAAJ&view_op=list_works&sortby=pubdate" target="_blank"> GoogleScholar</a>.
+I work with students interested in **human-computer interaction, usable privacy & security, privacy-enhancing technologies, health informatics, responsible artificial intelligence (AI)** research. Please review my [research](https://yuanyuanfeng.com/research/) and <a href="https://scholar.google.com/citations?user=XjkbPSwAAAAJ&amp;sortby=pubdate" target="_blank" rel="noopener noreferrer">recent publications</a> to determine whether your interests align with my work.
 
 ### Prospective Ph.D. Students
 
-I may have Ph.D. positions in Computer Science starting Fall 2027. Strong candidates should be self-motivated, passionate about research, interested in human-centered computing, and have programming skills. Ph.D. students at UVM typically are funded with full tuition and a minimum stipend of $36,000/year. Learn about the Ph.D. program <a href="https://www.uvm.edu/cems/cs/program/phd-computer-science" target="_blank">here</a>.
- 
-**Please do not email me about prospective Ph.D. positions.** An interest form will be available here in late December, 2026. It will ask about your background, research interests, how they connect to my work, and a link to your CV or résumé. I will contact students whose interests may be a good fit.
+I may have Ph.D. positions in Computer Science starting in Fall 2027. I look for self-motivated students with strong research interests and skills. 
 
-### Current Undergraduate/Master's Students at UVM
+**Funding:** Ph.D. students typically receive full tuition remission and a minimum annual stipend of $36,000. The stipend is compensation for 20 hours of work per week as a Graduate Research Assistant (GRA) or Graduate Teaching Assistant (GTA). It is not a scholarship.
 
-If you are currently an undergraduate or master's student at UVM and interested in working with me on a research project, please email me. Projects are often available for students with skills in **qualitative/quantitative research methods and software/app development**. The subject of your email should start with “**[UVM-student]**”. You should describe your background, relevant skills, and the research topics that interest you.
+For program requirements and admissions information, please visit the <a href="https://www.uvm.edu/cems/cs/program/phd-computer-science" target="_blank" rel="noopener noreferrer">UVM Computer Science Ph.D. program</a>.
 
-## Other Information for Ph.D. Students
+**Please do not email me about prospective Ph.D. positions.** An interest form will be available here in late December 2026. The form will ask about your background, research interests, how they relate to my work, and a link to your CV or résumé. I will contact students whose interests align with available research opportunities.
+
+**I do not recruit master’s students with GRA or GTA funding**. Please do not email me to request these assistantships.
+
+### Current Undergraduate and Master’s Students at UVM
+
+I may work with current UVM students on research projects through the following opportunities, subject to research fit and funding availability.
+
+- <a href="https://www.uvm.edu/cems/research-experience-undergraduates" target="_blank" rel="noopener noreferrer">Research Experience for Undergraduates (REU)</a>
+- <a href="https://catcoders.org/home" target="_blank" rel="noopener noreferrer">CatCoders</a>
+- Temporary hourly research positions (up to 8 hours per week)
+
+Relevant skills include qualitative and quantitative research methods, software development, and application development. 
+If you are interested, please email me with a subject line beginning with **\[UVM-student\]**. Briefly describe your background, relevant skills, and specific research interests.
+
+
+## Other Information for Prospective Ph.D. Students
 - <a href="https://stearnslab.yale.edu/modest-advice" target="_blank"> Modest Advice for Graduate Students</a>
 - <a href="https://drive.google.com/file/d/0Bzis5MXW83vCdUdXYnFIVDVOSkE/view?resourcekey=0-z3gPdGk4ptNuguAM8e8liQ" target="_blank"> How to Have a Bad Career in Research/Academia </a> (slides)
 - <a href="https://phdamerica.com/index.php/2025/08/08/your-phds-most-important-relationship-a-guide-to-managing-your-advisor/" target="_blank"> Managing Your Advisor </a>
