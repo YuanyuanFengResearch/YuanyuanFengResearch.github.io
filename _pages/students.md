@@ -34,13 +34,12 @@ For program requirements and admissions information, please visit the <a href="h
 
 ### Current Undergraduate and Master’s Students at UVM
 
-I may work with current UVM students on research projects through the following opportunities, subject to research fit and funding availability.
+I may work with current UVM students on research projects through the following opportunities, subject to research fit and funding availability. Relevant skills include qualitative and quantitative research methods, software development, and application development.
 
-- <a href="https://www.uvm.edu/cems/research-experience-undergraduates" target="_blank" rel="noopener noreferrer">Research Experience for Undergraduates (REU)</a>
 - <a href="https://catcoders.org/home" target="_blank" rel="noopener noreferrer">CatCoders</a>
+- <a href="https://www.uvm.edu/cems/research-experience-undergraduates" target="_blank" rel="noopener noreferrer">Research Experience for Undergraduates (REU)</a>
 - Temporary hourly research positions (up to 8 hours per week)
 
-Relevant skills include qualitative and quantitative research methods, software development, and application development. 
 If you are interested, please email me with a subject line beginning with **\[UVM-student\]**. Briefly describe your background, relevant skills, and specific research interests.
 
 
